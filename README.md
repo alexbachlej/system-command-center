@@ -9,42 +9,7 @@ A local, **read-only** terminal dashboard for Linux system status. One
 command, no install, no config, no network calls, no telemetry, no
 dependencies beyond the Python 3 standard library.
 
-```
-                          SYSTEM COMMAND CENTER
-LIVE |  host: box01                          refresh age: 0.4s  [q]uit [r]efresh
-                                                                   overall: OK
-
--- MACHINE -----------------------------------
-  host: box01   os: Ubuntu 22.04 LTS   kernel: 6.5.0-generic
-  uptime: 4d 11h 22m
-
--- CPU / LOAD ----------------------------------
-  Intel(R) Core(TM) i5-4340M CPU @ 2.90GHz (4 logical)
-  util: [######--------------]  32.1%
-  load avg: 0.42 0.31 0.28  [OK]
-
--- MEMORY / SWAP -------------------------------
-  mem:  [###---------------]  13.9%  1.1GiB/7.7GiB
-  swap: [------------------]   0.0%
-
--- DISKS ---------------------------------------
-  /                    [###----------]  23.7%
-  /boot/efi            [-------------]   1.2%
-
--- NETWORK --------------------------------------
-  wlp2s0     rx:      271B/s  tx:      714B/s
-
--- TOP PROCESSES (by memory) --------------------
-   1397  cinnamon              rss: 186.4MiB
-    975  Xorg                  rss: 97.7MiB
-
--- BATTERY / THERMAL -----------------------------
-  battery: n/a
-  temps: acpitz=14.0C  x86_pkg_temp=63.0C
-
--- FAILED SERVICES --------------------------------
-  no failed units
-```
+![System Command Center running in a terminal](assets/screenshot.png)
 
 ## Why
 
