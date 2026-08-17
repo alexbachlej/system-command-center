@@ -1,5 +1,9 @@
 # System Command Center
 
+> This is a small test/demo release artifact for **RailTaskLite**, a
+> client/server AI dev-orchestration tool: a real, working build produced
+> end-to-end through that pipeline, not a standalone flagship project.
+
 [![CI](https://github.com/alexbachlej/system-command-center/actions/workflows/ci.yml/badge.svg)](https://github.com/alexbachlej/system-command-center/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
