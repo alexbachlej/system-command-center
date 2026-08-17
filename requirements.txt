@@ -1,0 +1,5 @@
+# System Command Center has zero runtime dependencies: it is built entirely
+# on the Python 3 standard library (curses, os, platform, shutil, socket,
+# subprocess). This file exists so tooling that expects a requirements.txt
+# (dependency scanners, packaging pipelines, onboarding scripts) finds one
+# and confirms there is genuinely nothing to install.

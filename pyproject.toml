@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "system-command-center"
+version = "1.0.0"
+description = "A local, read-only, zero-dependency terminal dashboard for Linux system status."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Alex Bachlej" }]
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console :: Curses",
+    "Intended Audience :: System Administrators",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: System :: Monitoring",
+    "Topic :: Terminals",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/alexbachlej/system-command-center"
+Issues = "https://github.com/alexbachlej/system-command-center/issues"
+
+[project.scripts]
+scc = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+packages = ["scc"]
